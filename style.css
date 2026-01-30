@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+    box-sizing: border-box;
+}
+
+.xyz li a:hover{
+    background-color: brown;
+    border-radius: 5px;
+}
+.oioqw a:hover{
+   background-color: brown;
+    border-radius: 5px;
+}
+.im img{
+    height: 60vh;
+    width: 100vw;
+}
+.pqp{
+    list-style-type: none;
+}
+.pqp li a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.tytrew{
+    list-style-type: none;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tytrew li{
+    border: 2px solid rgb(2, 14, 6);
+    background-color: rgb(157, 219, 222);
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    font-size: 50px;
+}
+.tytrew li:hover{
+    background-color: crimson;
+}
+#datetime{
+    color: aliceblue;
+    font-size: 50px;
+    text-align: center;
+}
